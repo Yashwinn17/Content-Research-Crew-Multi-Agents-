@@ -1,0 +1,9 @@
+streamlit
+crewai
+crewai-tools
+python-dotenv
+langchain
+langchain-ollama
+langchain-google-genai
+pydantic
+tavily-python
